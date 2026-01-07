@@ -15,7 +15,7 @@ df = pd.read_csv("dataset/WA_Fn-UseC_-Telco-Customer-Churn.csv")
 df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
 df.dropna(subset=["TotalCharges"], inplace=True)
 
-# Encode target variable
+# Encode target variables
 df["Churn"] = df["Churn"].map({"No": 0, "Yes": 1})
 
 # Drop customerID
